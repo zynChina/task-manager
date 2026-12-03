@@ -2,6 +2,17 @@
 
 Node.js + React + Supabase 全栈实现，已按手册要求全部做完：输入框 + 优先级下拉添加任务、列表倒序、优先级标签、完成/删除、按优先级筛选、已完成删除线，数据落 Supabase 云端。
 
+## 已上线信息
+
+| 项目 | 地址 / 值 |
+| --- | --- |
+| 线上站点 | https://task-manager-seven-cyan-61.vercel.app |
+| GitHub 仓库 | https://github.com/zynChina/task-manager |
+| Supabase 项目 ID | `tkrgpeukcnnkurbexgsn`（Southeast Asia / Singapore） |
+| Vercel 项目 | zyn-china / task-manager |
+
+改完代码 push 到 main，Vercel 会自动重新部署。
+
 ![界面预览](./preview.png)
 
 ---
