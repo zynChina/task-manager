@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+client/node_modules/
+
+# 环境变量（千万不要提交！）
+.env
+.env.local
+.env.*.local
+
+# 构建产物
+client/dist/
+dist/
+
+# 本地演示数据
+data/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+
+# 部署平台缓存
+.vercel
+
+# 本地项目凭据
+.supabase-project.txt
